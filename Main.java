@@ -12,9 +12,8 @@ public class Main {
     // 2) CHECK FOR LONG
     public void solve(MyScanner sc){
         int n=sc.nextInt();
-     
+        
     }
-   
     public void brute(MyScanner sc){
         // print("-------------------");
     }

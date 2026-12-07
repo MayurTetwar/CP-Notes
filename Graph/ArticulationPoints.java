@@ -2,8 +2,6 @@ package Graph;
 import java.util.*;
 
 // Tarjan's Algorithum
-
-
 class ArticulationPoints {
     int timer = 0;
 
